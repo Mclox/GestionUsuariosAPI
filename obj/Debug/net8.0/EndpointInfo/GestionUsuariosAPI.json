@@ -10,6 +10,37 @@
     "version": "v1"
   },
   "paths": {
+    "/api/Auth/Register": {
+      "post": {
+        "tags": [
+          "Auth"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RegisterRequest"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RegisterRequest"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/RegisterRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
     "/api/Auth/Login": {
       "post": {
         "tags": [
@@ -34,6 +65,18 @@
             }
           }
         },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Migration/HashearContrasenasExistentes": {
+      "post": {
+        "tags": [
+          "Migration"
+        ],
         "responses": {
           "200": {
             "description": "OK"
@@ -378,11 +421,39 @@
     "schemas": {
       "LoginRequest": {
         "required": [
+          "contrasena",
           "correo"
         ],
         "type": "object",
         "properties": {
           "correo": {
+            "type": "string",
+            "nullable": true
+          },
+          "contrasena": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "RegisterRequest": {
+        "required": [
+          "contrasena",
+          "correo",
+          "nombre"
+        ],
+        "type": "object",
+        "properties": {
+          "nombre": {
+            "type": "string",
+            "nullable": true
+          },
+          "correo": {
+            "type": "string",
+            "nullable": true
+          },
+          "contrasena": {
             "type": "string",
             "nullable": true
           }
@@ -411,6 +482,11 @@
         "additionalProperties": false
       },
       "Usuario": {
+        "required": [
+          "contrasena",
+          "correo",
+          "nombre"
+        ],
         "type": "object",
         "properties": {
           "idUsuario": {

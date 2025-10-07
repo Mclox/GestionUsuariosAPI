@@ -19,15 +19,15 @@ namespace GestionUsuariosAPI.Helpers
         {
             var claims = new[]
             {
-                new Claim(JwtRegisteredClaimNames.Sub, usuario.Nombre),
-                new Claim("correo", usuario.Correo),
-                new Claim("idUsuario", usuario.IdUsuario.ToString())
-            };
+        new Claim(JwtRegisteredClaimNames.Sub, usuario.Nombre),
+        new Claim("correo", usuario.Correo),
+        new Claim("idUsuario", usuario.IdUsuario.ToString())
+    };
 
-            var clave = new SymmetricSecurityKey(
-                Encoding.UTF8.GetBytes(_configuration["Jwt:Key"])
-            );
+            var jwtKey = _configuration["Jwt:Key"]
+                ?? throw new InvalidOperationException("JWT Key no configurada");
 
+            var clave = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(jwtKey));
             var credenciales = new SigningCredentials(clave, SecurityAlgorithms.HmacSha256);
 
             var token = new JwtSecurityToken(

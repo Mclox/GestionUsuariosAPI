@@ -16,6 +16,32 @@
     "ReturnTypes": []
   },
   {
+    "ContainingType": "GestionUsuariosAPI.Controllers.AuthController",
+    "Method": "Register",
+    "RelativePath": "api/Auth/Register",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "GestionUsuariosAPI.Controllers.RegisterRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GestionUsuariosAPI.Controllers.MigrationController",
+    "Method": "HashearContrasenasExistentes",
+    "RelativePath": "api/Migration/HashearContrasenasExistentes",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "GestionUsuariosAPI.Controllers.RolesController",
     "Method": "EditarRol",
     "RelativePath": "api/Roles/Editar/{idRol}",

@@ -2,8 +2,8 @@
 {
     public class CrearUsuarioDTO
     {
-        public string Nombre { get; set; }
-        public string Correo { get; set; }
+        public required string Nombre { get; set; }
+        public required string Correo { get; set; }
         public bool Estado { get; set; }
     }
 

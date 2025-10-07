@@ -9,6 +9,7 @@ C:\Users\DELL\Documents\GestionUsuariosAPI\GestionUsuariosAPI\bin\Debug\net8.0\G
 C:\Users\DELL\Documents\GestionUsuariosAPI\GestionUsuariosAPI\bin\Debug\net8.0\AutoMapper.dll
 C:\Users\DELL\Documents\GestionUsuariosAPI\GestionUsuariosAPI\bin\Debug\net8.0\Azure.Core.dll
 C:\Users\DELL\Documents\GestionUsuariosAPI\GestionUsuariosAPI\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\DELL\Documents\GestionUsuariosAPI\GestionUsuariosAPI\bin\Debug\net8.0\BCrypt.Net-Next.dll
 C:\Users\DELL\Documents\GestionUsuariosAPI\GestionUsuariosAPI\bin\Debug\net8.0\Humanizer.dll
 C:\Users\DELL\Documents\GestionUsuariosAPI\GestionUsuariosAPI\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
 C:\Users\DELL\Documents\GestionUsuariosAPI\GestionUsuariosAPI\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
@@ -130,6 +131,7 @@ C:\Users\DELL\Documents\GestionUsuariosAPI\GestionUsuariosAPI\obj\Debug\net8.0\G
 C:\Users\DELL\Documents\GestionUsuariosAPI\GestionUsuariosAPI\obj\Debug\net8.0\GestionUsuariosAPI.csproj.CoreCompileInputs.cache
 C:\Users\DELL\Documents\GestionUsuariosAPI\GestionUsuariosAPI\obj\Debug\net8.0\GestionUsuariosAPI.MvcApplicationPartsAssemblyInfo.cs
 C:\Users\DELL\Documents\GestionUsuariosAPI\GestionUsuariosAPI\obj\Debug\net8.0\GestionUsuariosAPI.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\DELL\Documents\GestionUsuariosAPI\GestionUsuariosAPI\obj\Debug\net8.0\GestionUsuariosAPI.sourcelink.json
 C:\Users\DELL\Documents\GestionUsuariosAPI\GestionUsuariosAPI\obj\Debug\net8.0\rjimswa.dswa.cache.json
 C:\Users\DELL\Documents\GestionUsuariosAPI\GestionUsuariosAPI\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
 C:\Users\DELL\Documents\GestionUsuariosAPI\GestionUsuariosAPI\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
